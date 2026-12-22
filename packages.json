@@ -2,5 +2,9 @@
   {
     "package": "dmk",
     "url": "https://github.com/dm-k1/dmk"
+  },
+  {
+    "package": "cached",
+    "url": "https://github.com/dm-k1/cached"
   }
 ]
