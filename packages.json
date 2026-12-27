@@ -6,5 +6,9 @@
   {
     "package": "cached",
     "url": "https://github.com/dm-k1/cached"
+  },
+  {
+    "package": "SimScheduler",
+    "url": "https://github.com/dm-k1/SimScheduler"
   }
 ]
